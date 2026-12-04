@@ -1,0 +1,1 @@
+draw_sprite(spr_oneWay, 0, x, y);

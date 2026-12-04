@@ -1,0 +1,1 @@
+global.livesLeft = 3;

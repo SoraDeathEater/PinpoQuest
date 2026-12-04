@@ -1,0 +1,2 @@
+
+selectedSlot = 0;

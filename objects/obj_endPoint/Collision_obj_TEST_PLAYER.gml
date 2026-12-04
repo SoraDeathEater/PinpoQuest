@@ -1,0 +1,1 @@
+global.coinsObtained = obj_TEST_PLAYER.currentCoins;

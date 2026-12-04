@@ -1,0 +1,2 @@
+hasBullet = false;
+bulletShot = false;
